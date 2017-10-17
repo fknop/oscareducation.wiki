@@ -1,1 +1,1 @@
-[Git Workflow](https://github.com/fknop/oscareducation/wiki/Git-Workflow)
+* [Git Workflow](https://github.com/fknop/oscareducation/wiki/Git-Workflow)
