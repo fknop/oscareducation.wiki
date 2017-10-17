@@ -23,6 +23,10 @@ Examples:
 * `feat: add initial messaging system`
 * `docs: handleDeleteRequest function`
 
+* Don't use past tense on your commit message. Don't "added", do "add"
+* Don't start your message with an uppercase
+* If your commit message is too long, consider moving parts of your message to the commit description
+
 # Pull requests
 
 All the push to master will be done by pull request to avoid having an unstable master branch. Pull request will need to pass the continuous integration (TravisCI) and coverage test (coveralls) to be merged. For each pull request, one reviewer or two reviewers will need to review the code and ask for changes if needed.
