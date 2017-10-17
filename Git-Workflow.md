@@ -12,7 +12,7 @@ Here is the labels that are used for the commits. Always start your commit by on
 * `ci` for continuous integration
 * `fix` for a fix
 * `feat` for a feature
-* `style` for a style change (css)
+* `style` for a style change (css or html style change)
 * `docs` if there is just a documentation change
 * `test` if there is just a test change
 
