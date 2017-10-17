@@ -20,10 +20,10 @@ If you don't find your label, ask or use `misc` if it really doesn't fit any cat
 
 
 Examples: 
-
 * `feat: add initial messaging system`
 * `docs: handleDeleteRequest function`
 
+Do/don't:
 * Don't use past tense on your commit message. Don't "added", do "add"
 * Don't start your message with an uppercase
 * If your commit message is too long, consider moving parts of your message to the commit description
