@@ -1,1 +1,1 @@
-Welcome to the oscareducation wiki!
+[Git Workflow](https://github.com/fknop/oscareducation/wiki/Git-Workflow)
