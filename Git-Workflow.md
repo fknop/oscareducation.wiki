@@ -1,6 +1,8 @@
 # Branching
 
-TODO.
+Like the commits below, a branch should contain the smallest amount of work possible, a feature, or a fix. Each branch should be deleted after the pull request has been submited. 
+
+Name your branches with meaningful names like `fix-html-form` or `feat-urls` or `feat-message-models`. Once you're done working on your branch, add a pull request on GitHub, it will be tested against continuous integration. You also need to add a reviewer (and always add fknop). The reviewer may ask for changes on your PR. You can keep pushing on your branch and it will be added automatically to the open PR and the review process will continue.
 
 # Commits
 
