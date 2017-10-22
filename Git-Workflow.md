@@ -29,6 +29,7 @@ Do/don't:
 * Don't use past tense on your commit message. Don't "added", do "add"
 * Don't start your message with an uppercase
 * If your commit message is too long, consider moving parts of your message to the commit description
+* Don't end with a dot `.`
 
 
 ## Closing issues
